@@ -1,0 +1,17 @@
+,A_stilted_south,B_vertical_EW
+Specific yield (kWh/kWp),1000.0,878.0
+Energy (MWh/ha/yr),350.0,307.0
+"Ground light, annual mean (% open field)",80.7,83.3
+"Ground light, Apr-Sep mean (%)",81.3,83.3
+"Ground light, Apr-Sep min (%)",54.2,67.7
+"Ground light, Apr-Sep max (%)",94.2,97.2
+"Position of max, x (m)",4.6,0.0
+"Spread, max - min (pp)",40.0,29.4
+"Cropped area, strip 0.00 m: mean (%)",81.3,83.3
+"Cropped area, strip 0.00 m: spread (pp)",40.0,29.4
+"Cropped area, strip 0.25 m: mean (%)",81.3,83.1
+"Cropped area, strip 0.25 m: spread (pp)",40.0,23.4
+"Cropped area, strip 0.50 m: mean (%)",81.3,83.4
+"Cropped area, strip 0.50 m: spread (pp)",40.0,23.4
+"Cropped area, strip 1.00 m: mean (%)",81.4,84.6
+"Cropped area, strip 1.00 m: spread (pp)",40.0,23.4
